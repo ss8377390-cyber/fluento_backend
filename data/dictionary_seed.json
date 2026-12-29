@@ -1,0 +1,607 @@
+[
+  {
+    "word_id": "articulate",
+    "word": "articulate",
+    "english_meaning": "Able to express ideas clearly and effectively in speech or writing.",
+    "tamil_meaning": "கருத்துக்களைத் தெளிவாகவும் திறம்படவும் வெளிப்படுத்தும் திறன் கொண்ட",
+    "part_of_speech": "adjective",
+    "phonetic": "/ɑːrˈtɪk.jə.lət/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "She gave an articulate presentation during the client meeting.",
+        "sentence_ta": "வாடிக்கையாளர் கூட்டத்தில் அவள் தெளிவான விளக்கக்காட்சியை வழங்கினாள்.",
+        "audio_url": ""
+      },
+      {
+        "sentence": "Practicing aloud helps you become a more articulate speaker.",
+        "sentence_ta": "சத்தமாகப் பயிற்சி செய்வது உங்களைத் தெளிவாகப் பேச உதவும்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["eloquent", "clear", "expressive", "fluent"],
+    "antonyms": ["hesitant", "inarticulate", "unclear"],
+    "difficulty_level": "intermediate",
+    "related_words": ["clarify", "eloquent", "fluent"]
+  },
+  {
+    "word_id": "clarify",
+    "word": "clarify",
+    "english_meaning": "To make a statement or situation easier to understand and less confusing.",
+    "tamil_meaning": "குழப்பத்தை நீக்கி தெளிவுபடுத்து",
+    "part_of_speech": "verb",
+    "phonetic": "/ˈklær.ɪ.faɪ/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Could you clarify the deadline for this project?",
+        "sentence_ta": "இந்தத் திட்டத்திற்கான கடைசித் தேதியைத் தெளிவுபடுத்த முடியுமா?",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["explain", "illuminate", "simplify"],
+    "antonyms": ["confuse", "obscure"],
+    "difficulty_level": "elementary",
+    "related_words": ["articulate", "concise", "elaborate"]
+  },
+  {
+    "word_id": "confident",
+    "word": "confident",
+    "english_meaning": "Feeling sure about your own abilities, qualities, or ideas.",
+    "tamil_meaning": "தன்னம்பிக்கையுடைய",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˈkɒn.fɪ.dənt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "He sounded confident while answering the HR interview questions.",
+        "sentence_ta": "HR நேர்காணல் கேள்விகளுக்குப் பதிலளிக்கும்போது அவர் தன்னம்பிக்கையுடன் இருந்தார்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["assured", "self-reliant", "poised"],
+    "antonyms": ["nervous", "uncertain", "timid"],
+    "difficulty_level": "beginner",
+    "related_words": ["courage", "poise", "fluent"]
+  },
+  {
+    "word_id": "concise",
+    "word": "concise",
+    "english_meaning": "Giving a lot of information clearly and in a few words.",
+    "tamil_meaning": "சுருக்கமாகவும் தெளிவாகவும் உள்ள",
+    "part_of_speech": "adjective",
+    "phonetic": "/kənˈsaɪs/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Keep your self-introduction concise and relevant to the role.",
+        "sentence_ta": "உங்கள் சுய அறிமுகத்தைச் சுருக்கமாகவும் பணிக்குப் பொருத்தமாகவும் வைத்திருங்கள்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["brief", "succinct", "compact"],
+    "antonyms": ["wordy", "rambling", "lengthy"],
+    "difficulty_level": "intermediate",
+    "related_words": ["clarify", "summarize", "precise"]
+  },
+  {
+    "word_id": "collaborate",
+    "word": "collaborate",
+    "english_meaning": "To work together with other people to achieve a shared goal.",
+    "tamil_meaning": "பொதுவான இலக்கை அடைய மற்றவர்களுடன் இணைந்து பணியாற்று",
+    "part_of_speech": "verb",
+    "phonetic": "/kəˈlæb.ə.reɪt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Designers and engineers collaborate daily to build great products.",
+        "sentence_ta": "சிறந்த தயாரிப்புகளை உருவாக்க வடிவமைப்பாளர்களும் பொறியாளர்களும் தினமும் இணைந்து பணியாற்றுகிறார்கள்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["cooperate", "partner", "team up"],
+    "antonyms": ["compete", "oppose"],
+    "difficulty_level": "elementary",
+    "related_words": ["delegate", "coordinate", "consensus"]
+  },
+  {
+    "word_id": "resilient",
+    "word": "resilient",
+    "english_meaning": "Able to recover quickly from difficulties or setbacks.",
+    "tamil_meaning": "சிரமங்களிலிருந்து விரைவாக மீண்டு வரும் திறன் கொண்ட",
+    "part_of_speech": "adjective",
+    "phonetic": "/rɪˈzɪl.i.ənt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Staying resilient after a rejected application helps you grow stronger.",
+        "sentence_ta": "நிராகரிக்கப்பட்ட விண்ணப்பத்திற்குப் பிறகும் தளராமல் இருப்பது உங்களை வலுப்படுத்தும்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["adaptable", "tough", "determined"],
+    "antonyms": ["fragile", "vulnerable"],
+    "difficulty_level": "intermediate",
+    "related_words": ["persevere", "adapt", "confident"]
+  },
+  {
+    "word_id": "elaborate",
+    "word": "elaborate",
+    "english_meaning": "To add more detail or explain something more fully.",
+    "tamil_meaning": "மேலும் விரிவாக விளக்கு",
+    "part_of_speech": "verb",
+    "phonetic": "/ɪˈlæb.ə.reɪt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Could you elaborate on your internship experience?",
+        "sentence_ta": "உங்கள் பயிற்சி அனுபவத்தைப் பற்றி விரிவாகக் கூற முடியுமா?",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["expand", "detail", "specify"],
+    "antonyms": ["condense", "simplify"],
+    "difficulty_level": "intermediate",
+    "related_words": ["clarify", "concise", "illustrate"]
+  },
+  {
+    "word_id": "punctual",
+    "word": "punctual",
+    "english_meaning": "Arriving or doing something at the exact agreed time.",
+    "tamil_meaning": "சரியான நேரத்தைக் கடைப்பிடிக்கும்",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˈpʌŋk.tʃu.əl/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Being punctual shows respect for your interviewer's time.",
+        "sentence_ta": "சரியான நேரத்திற்கு வருவது நேர்காணல் எடுப்பவரின் நேரத்திற்கு மதிப்பளிப்பதைக் காட்டுகிறது.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["prompt", "on time", "timely"],
+    "antonyms": ["late", "tardy", "delayed"],
+    "difficulty_level": "elementary",
+    "related_words": ["reliable", "consistent", "schedule"]
+  },
+  {
+    "word_id": "fluent",
+    "word": "fluent",
+    "english_meaning": "Able to speak or write a language easily, smoothly, and accurately.",
+    "tamil_meaning": "ஒரு மொழியைச் சரளமாகவும் பிழையின்றியும் பேசும் திறன் கொண்ட",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˈfluː.ənt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Daily speaking practice will make you fluent in English.",
+        "sentence_ta": "தினசரிப் பேச்சுப் பயிற்சி உங்களை ஆங்கிலத்தில் சரளமாகப் பேச வைக்கும்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["smooth", "natural", "articulate"],
+    "antonyms": ["halting", "awkward", "broken"],
+    "difficulty_level": "beginner",
+    "related_words": ["articulate", "confident", "pronounce"]
+  },
+  {
+    "word_id": "grateful",
+    "word": "grateful",
+    "english_meaning": "Feeling or showing thanks for kindness or help received.",
+    "tamil_meaning": "நன்றியுணர்வு கொண்ட",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˈɡreɪt.fəl/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "I am grateful to my mentor for guiding me through my career switch.",
+        "sentence_ta": "என் பணி மாற்றத்தில் வழிகாட்டிய வழிகாட்டிக்கு நான் நன்றியுள்ளவனாக இருக்கிறேன்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["thankful", "appreciative", "obliged"],
+    "antonyms": ["ungrateful", "thankless"],
+    "difficulty_level": "beginner",
+    "related_words": ["appreciate", "courteous", "polite"]
+  },
+  {
+    "word_id": "acknowledge",
+    "word": "acknowledge",
+    "english_meaning": "To accept, admit, or show that you have noticed or received something.",
+    "tamil_meaning": "ஏற்றுக்கொள் அல்லது கிடைத்ததை உறுதிப்படுத்து",
+    "part_of_speech": "verb",
+    "phonetic": "/əkˈnɒl.ɪdʒ/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Please acknowledge receipt of this email at your convenience.",
+        "sentence_ta": "இந்த மின்னஞ்சல் கிடைத்ததை உங்கள் வசதிக்கேற்ப உறுதிப்படுத்தவும்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["recognize", "confirm", "admit"],
+    "antonyms": ["ignore", "deny", "overlook"],
+    "difficulty_level": "intermediate",
+    "related_words": ["clarify", "appreciate", "confirm"]
+  },
+  {
+    "word_id": "prioritize",
+    "word": "prioritize",
+    "english_meaning": "To decide which tasks are most important so you do them first.",
+    "tamil_meaning": "முன்னுரிமை கொடுத்து வரிசைப்படுத்து",
+    "part_of_speech": "verb",
+    "phonetic": "/praɪˈɒr.ɪ.taɪz/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Before exams, prioritize revising topics you find difficult.",
+        "sentence_ta": "தேர்வுக்கு முன், கடினமாக உணரும் பாடங்களைத் திருப்புவதற்கு முன்னுரிமை அளியுங்கள்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["rank", "focus on", "order"],
+    "antonyms": ["neglect", "postpone"],
+    "difficulty_level": "intermediate",
+    "related_words": ["schedule", "efficient", "manage"]
+  },
+  {
+    "word_id": "empathetic",
+    "word": "empathetic",
+    "english_meaning": "Able to understand and share the feelings of another person.",
+    "tamil_meaning": "மற்றவர்களின் உணர்வுகளைப் புரிந்துகொண்டு பகிர்ந்துகொள்ளும்",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˌem.pəˈθet.ɪk/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "An empathetic manager listens patiently to team concerns.",
+        "sentence_ta": "பரிவுள்ள மேலாளர் அணியின் கவலைகளைப் பொறுமையுடன் கேட்பார்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["compassionate", "understanding", "caring"],
+    "antonyms": ["indifferent", "unsympathetic"],
+    "difficulty_level": "advanced",
+    "related_words": ["courteous", "grateful", "patient"]
+  },
+  {
+    "word_id": "mitigate",
+    "word": "mitigate",
+    "english_meaning": "To make something harmful, unpleasant, or bad less severe.",
+    "tamil_meaning": "தீமை அல்லது கடுமையைக் குறை",
+    "part_of_speech": "verb",
+    "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Testing early helps mitigate risks before launching the app.",
+        "sentence_ta": "முன்கூட்டியே சோதிப்பது செயலியை வெளியிடும் முன் ஆபத்துகளைக் குறைக்க உதவுகிறது.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["reduce", "alleviate", "ease"],
+    "antonyms": ["aggravate", "worsen", "intensify"],
+    "difficulty_level": "advanced",
+    "related_words": ["resolve", "prevent", "optimize"]
+  },
+  {
+    "word_id": "reluctant",
+    "word": "reluctant",
+    "english_meaning": "Unwilling and hesitant to do something.",
+    "tamil_meaning": "தயங்கும் அல்லது விருப்பமில்லாத",
+    "part_of_speech": "adjective",
+    "phonetic": "/rɪˈlʌk.tənt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Many learners feel reluctant to speak English in front of a crowd.",
+        "sentence_ta": "பல கற்பவர்கள் கூட்டத்தின் முன் ஆங்கிலம் பேசத் தயங்குகிறார்கள்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["hesitant", "unwilling", "cautious"],
+    "antonyms": ["eager", "enthusiastic", "willing"],
+    "difficulty_level": "intermediate",
+    "related_words": ["confident", "courage", "hesitate"]
+  },
+  {
+    "word_id": "courteous",
+    "word": "courteous",
+    "english_meaning": "Polite, respectful, and considerate in manner.",
+    "tamil_meaning": "பணிவான மற்றும் மரியாதையான",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˈkɜː.ti.əs/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Always remain courteous even when handling a difficult customer.",
+        "sentence_ta": "கடினமான வாடிக்கையாளரைக் கையாளும்போது கூட எப்போதும் பணிவாக இருங்கள்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["polite", "respectful", "gracious"],
+    "antonyms": ["rude", "impolite", "discourteous"],
+    "difficulty_level": "elementary",
+    "related_words": ["grateful", "empathetic", "professional"]
+  },
+  {
+    "word_id": "consistent",
+    "word": "consistent",
+    "english_meaning": "Acting or performing in the same reliable way over time.",
+    "tamil_meaning": "தொடர்ச்சியான மற்றும் நிலையான",
+    "part_of_speech": "adjective",
+    "phonetic": "/kənˈsɪs.tənt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Consistent effort for fifteen minutes a day beats cramming once a week.",
+        "sentence_ta": "வாரத்திற்கு ஒருமுறை திணிப்பதை விட தினமும் பதினைந்து நிமிட தொடர் முயற்சி சிறந்தது.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["steady", "regular", "dependable"],
+    "antonyms": ["inconsistent", "erratic"],
+    "difficulty_level": "elementary",
+    "related_words": ["punctual", "persistent", "habit"]
+  },
+  {
+    "word_id": "persuade",
+    "word": "persuade",
+    "english_meaning": "To convince someone to do or believe something through reasoning.",
+    "tamil_meaning": "நியாயமான காரணங்களால் ஒருவரைச் சம்மதிக்க வை",
+    "part_of_speech": "verb",
+    "phonetic": "/pəˈsweɪd/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "She used clear data to persuade the team to adopt the new design.",
+        "sentence_ta": "புதிய வடிவமைப்பை ஏற்க அணியைச் சம்மதிக்க வைக்க அவள் தெளிவான தரவைப் பயன்படுத்தினாள்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["convince", "influence", "encourage"],
+    "antonyms": ["discourage", "dissuade"],
+    "difficulty_level": "intermediate",
+    "related_words": ["articulate", "negotiate", "pitch"]
+  },
+  {
+    "word_id": "feasible",
+    "word": "feasible",
+    "english_meaning": "Possible and practical to do easily or conveniently.",
+    "tamil_meaning": "நடைமுறைக்குச் சாத்தியமான",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˈfiː.zə.bəl/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Completing the prototype by Friday is feasible if we split the work.",
+        "sentence_ta": "வேலையைப் பிரித்துக் கொண்டால் வெள்ளிக்கிழமைக்குள் முன்மாதிரியை முடிப்பது சாத்தியமே.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["practical", "achievable", "viable"],
+    "antonyms": ["impossible", "impractical"],
+    "difficulty_level": "advanced",
+    "related_words": ["efficient", "prioritize", "pragmatic"]
+  },
+  {
+    "word_id": "appreciate",
+    "word": "appreciate",
+    "english_meaning": "To recognize the value of something or feel thankful for it.",
+    "tamil_meaning": "மதித்துப் பாராட்டு அல்லது நன்றியுடன் ஏற்றுக்கொள்",
+    "part_of_speech": "verb",
+    "phonetic": "/əˈpriː.ʃi.eɪt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "I really appreciate your honest feedback on my pronunciation.",
+        "sentence_ta": "என் உச்சரிப்பு குறித்த உங்கள் நேர்மையான கருத்தை நான் மிகவும் பாராட்டுகிறேன்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["value", "cherish", "thank"],
+    "antonyms": ["undervalue", "disregard"],
+    "difficulty_level": "beginner",
+    "related_words": ["grateful", "acknowledge", "courteous"]
+  },
+  {
+    "word_id": "efficient",
+    "word": "efficient",
+    "english_meaning": "Working in a well-organized way without wasting time or energy.",
+    "tamil_meaning": "நேரத்தையும் ஆற்றலையும் வீணாக்காமல் திறமையாகச் செயல்படும்",
+    "part_of_speech": "adjective",
+    "phonetic": "/ɪˈfɪʃ.ənt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Spaced repetition is an efficient method to remember new words.",
+        "sentence_ta": "இடைவெளி விட்டுப் படிப்பது புதிய சொற்களை நினைவில் கொள்ளும் திறமையான முறையாகும்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["productive", "organized", "streamlined"],
+    "antonyms": ["inefficient", "wasteful"],
+    "difficulty_level": "elementary",
+    "related_words": ["prioritize", "feasible", "consistent"]
+  },
+  {
+    "word_id": "initiative",
+    "word": "initiative",
+    "english_meaning": "The ability to assess and start things independently without being told.",
+    "tamil_meaning": "தானாக முன்வந்து செயல்படும் முயற்சி",
+    "part_of_speech": "noun",
+    "phonetic": "/ɪˈnɪʃ.ə.tɪv/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Employers value candidates who take initiative to solve problems.",
+        "sentence_ta": "பிரச்சனைகளைத் தீர்க்கத் தானாக முன்வரும் பணியாளர்களை நிறுவனங்கள் மதிக்கின்றன.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["proactiveness", "enterprise", "drive"],
+    "antonyms": ["passivity", "apathy"],
+    "difficulty_level": "intermediate",
+    "related_words": ["proactive", "confident", "resilient"]
+  },
+  {
+    "word_id": "proactive",
+    "word": "proactive",
+    "english_meaning": "Creating or controlling a situation rather than just responding after it happens.",
+    "tamil_meaning": "முன்கூட்டியே திட்டமிட்டுச் செயல்படும்",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˌprəʊˈæk.tɪv/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Being proactive about asking questions prevents misunderstandings later.",
+        "sentence_ta": "கேள்விகளை முன்கூட்டியே கேட்பது பின்வரும் தவறான புரிதல்களைத் தவிர்க்கும்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["forward-looking", "prepared", "enterprising"],
+    "antonyms": ["reactive", "passive"],
+    "difficulty_level": "advanced",
+    "related_words": ["initiative", "prioritize", "efficient"]
+  },
+  {
+    "word_id": "generous",
+    "word": "generous",
+    "english_meaning": "Willing to give help, time, or money freely to others.",
+    "tamil_meaning": "தாராள குணமுடைய",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˈdʒen.ər.əs/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Thank you for being so generous with your time today.",
+        "sentence_ta": "இன்று உங்கள் நேரத்தைத் தாராளமாக ஒதுக்கியதற்கு நன்றி.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["kind", "charitable", "unselfish"],
+    "antonyms": ["selfish", "stingy"],
+    "difficulty_level": "beginner",
+    "related_words": ["grateful", "courteous", "empathetic"]
+  },
+  {
+    "word_id": "accurate",
+    "word": "accurate",
+    "english_meaning": "Correct, exact, and free from mistakes.",
+    "tamil_meaning": "துல்லியமான மற்றும் பிழையற்ற",
+    "part_of_speech": "adjective",
+    "phonetic": "/ˈæk.jə.rət/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Accurate pronunciation makes it easier for listeners to understand you.",
+        "sentence_ta": "துல்லியமான உச்சரிப்பு கேட்பவர்கள் உங்களை எளிதாகப் புரிந்துகொள்ள உதவும்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["exact", "precise", "correct"],
+    "antonyms": ["inaccurate", "wrong", "vague"],
+    "difficulty_level": "beginner",
+    "related_words": ["precise", "clarify", "fluent"]
+  },
+  {
+    "word_id": "precise",
+    "word": "precise",
+    "english_meaning": "Marked by exactness and accuracy of expression or detail.",
+    "tamil_meaning": "மிகத் துல்லியமான",
+    "part_of_speech": "adjective",
+    "phonetic": "/prɪˈsaɪs/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Use precise words when describing technical bugs to your team.",
+        "sentence_ta": "உங்கள் அணியிடம் தொழில்நுட்பப் பிழைகளை விவரிக்கும்போது துல்லியமான சொற்களைப் பயன்படுத்துங்கள்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["exact", "accurate", "specific"],
+    "antonyms": ["vague", "imprecise", "ambiguous"],
+    "difficulty_level": "intermediate",
+    "related_words": ["accurate", "concise", "clarify"]
+  },
+  {
+    "word_id": "summarize",
+    "word": "summarize",
+    "english_meaning": "To give a brief statement of the main points of something.",
+    "tamil_meaning": "முக்கியக் கருத்துக்களைச் சுருக்கமாகக் கூறு",
+    "part_of_speech": "verb",
+    "phonetic": "/ˈsʌm.ə.raɪz/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Let me summarize the action items before we end the meeting.",
+        "sentence_ta": "கூட்டத்தை முடிப்பதற்கு முன் செயல் திட்டங்களைச் சுருக்கமாகக் கூறுகிறேன்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["recap", "condense", "outline"],
+    "antonyms": ["elaborate", "expand"],
+    "difficulty_level": "elementary",
+    "related_words": ["concise", "elaborate", "clarify"]
+  },
+  {
+    "word_id": "ambiguous",
+    "word": "ambiguous",
+    "english_meaning": "Open to more than one interpretation; not having one obvious meaning.",
+    "tamil_meaning": "இருபொருள் படும்படியான அல்லது தெளிவற்ற",
+    "part_of_speech": "adjective",
+    "phonetic": "/æmˈbɪɡ.ju.əs/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Avoid ambiguous instructions when writing emails to clients.",
+        "sentence_ta": "வாடிக்கையாளர்களுக்கு மின்னஞ்சல் எழுதும்போது தெளிவற்ற அறிவுறுத்தல்களைத் தவிர்க்கவும்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["unclear", "vague", "cryptic"],
+    "antonyms": ["clear", "explicit", "unambiguous"],
+    "difficulty_level": "advanced",
+    "related_words": ["clarify", "precise", "articulate"]
+  },
+  {
+    "word_id": "adaptable",
+    "word": "adaptable",
+    "english_meaning": "Able to adjust easily to new conditions or environments.",
+    "tamil_meaning": "புதிய சூழ்நிலைகளுக்கு ஏற்ப எளிதில் மாறிக்கொள்ளும்",
+    "part_of_speech": "adjective",
+    "phonetic": "/əˈdæp.tə.bəl/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Being adaptable is essential in fast-moving workplaces.",
+        "sentence_ta": "வேகமாக மாறும் பணியிடங்களில் சூழலுக்கு ஏற்ப மாறும் திறன் அவசியம்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["flexible", "versatile", "resilient"],
+    "antonyms": ["rigid", "inflexible"],
+    "difficulty_level": "intermediate",
+    "related_words": ["resilient", "collaborate", "proactive"]
+  },
+  {
+    "word_id": "negotiate",
+    "word": "negotiate",
+    "english_meaning": "To discuss something formally in order to reach an agreement.",
+    "tamil_meaning": "உடன்பாட்டிற்கு வரப் பேச்சுவார்த்தை நடத்து",
+    "part_of_speech": "verb",
+    "phonetic": "/nɪˈɡəʊ.ʃi.eɪt/",
+    "audio_url": "",
+    "example_sentences": [
+      {
+        "sentence": "Prepare market data before you negotiate your salary offer.",
+        "sentence_ta": "சம்பளப் பேச்சுவார்த்தைக்கு முன் சந்தைத் தரவைத் தயாராக வைத்திருங்கள்.",
+        "audio_url": ""
+      }
+    ],
+    "synonyms": ["bargain", "mediate", "discuss"],
+    "antonyms": ["refuse", "dictate"],
+    "difficulty_level": "intermediate",
+    "related_words": ["persuade", "collaborate", "consensus"]
+  }
+]
